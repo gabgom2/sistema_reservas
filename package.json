@@ -18,5 +18,8 @@
   "bugs": {
     "url": "https://github.com/gabgom2/sistema_reservas/issues"
   },
-  "homepage": "https://github.com/gabgom2/sistema_reservas#readme"
+  "homepage": "https://github.com/gabgom2/sistema_reservas#readme",
+  "dependencies": {
+    "dotenv": "^18.0.10"
+  }
 }
